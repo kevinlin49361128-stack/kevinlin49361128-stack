@@ -15,7 +15,8 @@ products: notarized installers, live demos, test suites, real release tags.
 
 ### 🪐 [Solar System 3D](https://github.com/kevinlin49361128-stack/solar-system-3d) &nbsp;·&nbsp; browser 3D astronomy simulator
 
-Real NASA J2000 orbital mechanics with a Newton-Raphson Kepler solver and an
+Planet positions within 6″ of NASA JPL Horizons as seen from Earth (VSOP87),
+a Newton-Raphson Kepler solver for moons and comets, and an
 optional Yoshida-4 N-body integrator. Three viewing tiers (solar system → 50 ly
 neighbourhood → galactic disc) with seamless transitions. Observer mode renders
 the sky with Hosek-Wilkie atmospheric scattering, applies stellar proper motion
@@ -23,7 +24,7 @@ the sky with Hosek-Wilkie atmospheric scattering, applies stellar proper motion
 shows true north. INDI / ASCOM telescope bridge for amateur scopes.
 
 **Live demo:** <https://solar-system-3d-kappa.vercel.app/>
-**Stack:** Three.js · TypeScript · Vite · WebGL2 · 483 tests, MIT
+**Stack:** Three.js · TypeScript · Vite · WebGL2 · 565 tests, MIT
 
 ---
 
@@ -67,7 +68,7 @@ are tools I wished existed for the rehearsals and chamber-music groups I play in
 
 ## Currently shipping
 
-- **Solar System 3D `v0.10.0`** — see the [release notes](https://github.com/kevinlin49361128-stack/solar-system-3d/releases/tag/v0.10.0)
+- **Solar System 3D `v0.11.0`** — see the [release notes](https://github.com/kevinlin49361128-stack/solar-system-3d/releases/tag/v0.11.0)
 - **Score Arranger** — public macOS release; web landing for download
 - More on [my repositories →](https://github.com/kevinlin49361128-stack?tab=repositories)
 
